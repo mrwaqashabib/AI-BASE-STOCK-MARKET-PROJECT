@@ -1,0 +1,7 @@
+
+__pycache__/
+*.pyc
+*.db
+.env
+secrets.toml
+venv/
