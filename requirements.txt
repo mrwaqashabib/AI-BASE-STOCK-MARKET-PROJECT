@@ -1,10 +1,27 @@
+# Core UI & data
 streamlit
-yfinance
 plotly
 pandas
 numpy
+scipy
+
+# Market data
+yfinance
+financedatabase
+
+# Auth / QR codes / card encryption
+qrcode
+pillow
+cryptography
+
+# Classical ML (pro_ml.py)
 scikit-learn
 xgboost
+
+# Quantum portfolio modules (quantum_engine.py, quantum_qaoa.py)
 qiskit
-cryptography
-financedatabase
+qiskit-algorithms
+qiskit-optimization
+
+qrcode[pil]
+pillow
